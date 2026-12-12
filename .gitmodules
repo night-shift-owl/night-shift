@@ -1,0 +1,6 @@
+[submodule "factory-app"]
+	path = factory-app
+	url = https://github.com/night-shift-owl/factory-app.git
+[submodule "factory-hub"]
+	path = factory-hub
+	url = https://github.com/night-shift-owl/factory-hub.git
